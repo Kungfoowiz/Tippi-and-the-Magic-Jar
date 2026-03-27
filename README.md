@@ -1,4 +1,4 @@
-# 🎶🍯 Tippi the Bard and the Wandering Rumble
+# 🎶🍯 Tippi the Bard and the Magic Jar
 
 ## Beginning — The Magic Jar
 In a sun‑bright land where the days
